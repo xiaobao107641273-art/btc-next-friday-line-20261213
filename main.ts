@@ -2,6 +2,6 @@
 // Deterministic, no network, no randomness; writes exactly that one line (no trailing newline) to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
-  "Fri Dec 18: BTC closes at $48,450 as weekly options expiry pins spot near $48,500 max pain and dealer hedging lifts every dip into the print.";
+  "Fri Dec 18: BTC closes $48,450 — $1.31B Deribit weekly options expire 08:00 UTC into quad witching, and dealer hedging pins spot under the $50,000 call wall.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line, "utf8");
