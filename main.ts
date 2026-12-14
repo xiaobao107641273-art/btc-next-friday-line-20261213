@@ -1,4 +1,5 @@
-// Bitcoin Next Friday entry: one exact Dec 18 close call, one reason.
+// Bitcoin Next Friday entry v2: one exact Dec 18 close call, one reason.
+// Three anchors: $1.31B Deribit weekly expiry, 08:00 UTC quad witching, $50,000 call wall.
 // Deterministic, no network, no randomness; writes exactly that one line (no trailing newline) to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
